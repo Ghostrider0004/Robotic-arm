@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "created": "2026-04-17T14:04:56",
+    "port": "COM5",
+    "frame_count": 6,
+    "joints": [
+      "base",
+      "shoulder",
+      "elbow",
+      "wrist",
+      "gripper"
+    ]
+  },
+  "frames": [
+    {
+      "timestamp": "2026-04-17T14:03:14.947",
+      "angles": {
+        "base": 0,
+        "shoulder": 90,
+        "elbow": 90,
+        "wrist": 90,
+        "gripper": 0
+      }
+    },
+    {
+      "timestamp": "2026-04-17T14:04:02.925",
+      "angles": {
+        "base": 0,
+        "shoulder": 30,
+        "elbow": 155,
+        "wrist": 90,
+        "gripper": 0
+      }
+    },
+    {
+      "timestamp": "2026-04-17T14:04:12.481",
+      "angles": {
+        "base": 0,
+        "shoulder": 80,
+        "elbow": 125,
+        "wrist": 90,
+        "gripper": 0
+      }
+    },
+    {
+      "timestamp": "2026-04-17T14:04:22.891",
+      "angles": {
+        "base": 155,
+        "shoulder": 80,
+        "elbow": 125,
+        "wrist": 90,
+        "gripper": 0
+      }
+    },
+    {
+      "timestamp": "2026-04-17T14:04:37.592",
+      "angles": {
+        "base": 155,
+        "shoulder": 15,
+        "elbow": 140,
+        "wrist": 125,
+        "gripper": 0
+      }
+    },
+    {
+      "timestamp": "2026-04-17T14:04:50.802",
+      "angles": {
+        "base": 155,
+        "shoulder": 60,
+        "elbow": 85,
+        "wrist": 125,
+        "gripper": 0
+      }
+    }
+  ]
+}
